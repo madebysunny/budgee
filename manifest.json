@@ -1,0 +1,11 @@
+{
+  "name": "sunny's reset",
+  "short_name": "sunny's reset",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7f6",
+  "theme_color": "#f9b9bf",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
